@@ -6,7 +6,7 @@ The app predicts heart disease (yes/no) from 13 patient features using a logisti
 
 **Group members:** Ashad Masood and Abdulrahman (BDA700 Project Milestone 2)
 
-**Live app:** https://your-app-name.streamlit.app
+**Live app:** [https://your-app-name.streamlit.app](https://heart-disease-ashad.streamlit.app/)
 
 ## Run locally
 
